@@ -12,24 +12,35 @@
 </head>
 <body>
     <header>
-        <h1>Dream Trips Company</h1>
+        <h1>Dream Trips</h1>
+        <img src="images/dream-trips.png" alt="Dream Trips Logo" id="logo">
+        <nav>
+            <ul class="navigation">
+                <li><a href="#" id="all-destinations" class="page-btn">Destinations</a></li>
+                <li><a href="#" id="travel-packages" class="page-btn">Travel Packages</a></li>
+                <li><a href="sendReview.html" id="review" class="page-btn">Review</a></li>
+                <li><a href="contact.html" id="contact" class="page-btn">Contact Us</a></li>
+            </ul>
+        </nav>
     </header>
     <main>
-        <h2>Site Purpose</h2>
-        <p>The site provides a hub for international and national travels, by providing information, booking options, and travel tips. </p>
-        <h2>Scenarios</h2>
-        <p>What is your kind of place to travel?</p>
-        <p>You are going on a vacation or a business trip?</p>
-        <h2>Color Schema</h2>
-        <p>Primary Color: #00118F</p>
-        <p>Secondary Color: #FFDA1F</p>
-        <p>Background Color: #F2F2F8</p>
-        <p>Text Color: #000000</p>
-        <h2>Typography</h2>
-        <p>Primary Font: Roboto</p>
-        <p>Secondary Font: PT Serif</p>
-        <h2>Layout</h2>
-        <img src="images/siteplan.png" alt="Website Layout Plan">
+        <h2 id="page-title"></h2>
+     <section>
+        <div class="destinations-popular"></div>
+    </section>
+        <h2>What our customers say</h2>
+    <section class="testimonial">
+        <blockquote id="testimonialQuote"></blockquote>
+        <p id="testimonialAuthor"></p>
+    </section>
+    <section class="newsletter">
+        <form id="newsletterForm">
+            <label for="emailInput">Receive exclusive offers</label>
+            <input id="emailInput" type="email" placeholder="Your email" required>
+            <button type="submit">Subscribe</button>
+        </form>
+        <p class="status" id="newsletterStatus"></p>
+    </section>
     </main>
     <footer>
         <p id="current">&copy;<span> 2025 Guilherme Oliveira | Brazil</span></p>
