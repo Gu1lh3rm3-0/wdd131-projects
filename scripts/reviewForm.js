@@ -1,3 +1,7 @@
+document.querySelector(
+    "#last"
+).textContent = ` Last Modification: ${document.lastModified}`;
+
 const travels = [
     {
         location: "Portugal, Lisboon"

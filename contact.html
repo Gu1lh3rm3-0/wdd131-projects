@@ -16,15 +16,56 @@
         <img src="images/dream-trips.png" alt="Dream Trips Logo" id="logo">
         <nav>
             <ul class="navigation">
-                <li><a href="#" id="all-destinations" class="page-btn">Destinations</a></li>
-                <li><a href="#" id="travel-packages" class="page-btn">Travel Packages</a></li>
+                <li><a href="siteplan.html" id="all-destinations" class="page-btn">Destinations</a></li>
+                <li><a href="siteplan.html" id="travel-packages" class="page-btn">Travel Packages</a></li>
                 <li><a href="sendReview.html" id="review" class="page-btn">Review</a></li>
                 <li><a href="contact.html" id="contact" class="page-btn">Contact Us</a></li>
             </ul>
         </nav>
     </header>
-    <main>
+    <main class="contact">
         <h2>Contact Us</h2>
+         <p>We love questions and feedback – and we're always happy to help! Here are some ways to contact us.</p>
+        </div>
+        <div class="contact">
+            <div class="number">
+                <h2>Phone Number</h2>
+                <p>(555) 534-3344 </p>
+            </div>
+            <div class="email">
+                <h2>E-Mail</h2>
+                <p>whitewaterrafting@gmail.com</p>
+            </div>
+        </div>
+        <section class="google">
+            <div class="address">
+                <h2>Address</h2>
+                <p>Washington DC, VI, USA</p>
+                <p>The perfect place to find your next adventure!</p>
+            </div>
+            <div class="map">
+                <iframe src="https://maps.app.goo.gl/2GowbDwDeiPwYqg97" width="500" height="450" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </section>
+         <form class="form">
+            <fieldset>
+                <legend>Send us a message!</legend>
+                <label for="fullname">Full Name:</label>
+                <input type="text" name="fullname" id="fullname" placeholder="Full Name">
+                <label for="useremail">E-mail:</label>
+                <input type="text" name="useremail" id="useremail" placeholder="E-mail">
+                <a>Purpose of the message:</a>
+                <label for="general">General Inquiry</label>
+                <input type="radio" name="purpose" id="general">
+                <label for="reservation">Reservation Question</label>
+                <input type="radio" name="purpose" id="reservation">
+                <label for="website">Website Suggestion</label>
+                <input type="radio" name="purpose" id="website">
+                <label for="message">Message:</label>
+                <textarea name="message" id="message" rows="4"></textarea>
+            </fieldset>
+            <button type="submit">Send the Message</button>
+        </form>
     </main>
     <footer>
         <p id="current">&copy;<span> 2025 Guilherme Oliveira | Brazil</span></p>

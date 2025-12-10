@@ -8,6 +8,12 @@
     --font-text: 'PT Serif', serif;
 }
 
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
 h1, h2, h3 {
     font-family: var(--font-title);
     color: var(--text-color);
@@ -33,23 +39,91 @@ header img#logo {
     margin: 0 auto;
     border-radius: 8em;
     border: #000000 2px solid;
-    width: 100px;
+    width: 200px;
+}
+
+nav ul {
+	list-style: none;
+	display: flex;
+	flex-direction: column;
+}
+
+nav a {
+	display: block;
+	color: #fff;
+	text-align: center;
+	padding: 1rem;
+	text-decoration: none;
+	font-size: larger;
+}
+
+nav a:hover {
+	text-decoration: underline double;
+	background-color: #eee;
+	color: #000;
+}
+
+#menu {
+	display: block;
+	font-size: 2rem;
+	font-weight:700;
+	text-decoration: none;
+	padding: .5rem .75rem;
+	background-color: var(--primary-color);
+	color: var(--secondary-color);
+}
+
+#menu::before {
+	content: "≡";
 }
 
 .navigation {
-    list-style-type: none;
-    padding: 0;
-    margin: 0;
-    display: flex;
-    justify-content: center;
-    gap: 20px;
-    font-family: var(--font-title);
+	list-style: none;
+	margin: 0 auto;
+	max-width: 760px;
 }
 
+.navigation li {
+	display: none;
+}
 .navigation a {
-    color: var(--text-color2);
-    text-decoration: none;
-    font-size: 1.2em;
+	display: block;
+	padding: 0.75rem;
+	text-align: left;
+	text-decoration: none;
+	font-weight: 700;
+	transition: 0.5s;
+	font-size: clamp(1rem, 2vmin, 1.5rem);
+}
+
+.navigation a:hover, navigation a:active {
+	color: white;
+	background-color: black;
+}
+
+.show li {
+	display: block;
+}
+
+#menu.show::before {
+	content: "X";
+}
+
+
+@media only screen and (min-width: 40em) {
+	.navigation {
+		display: flex;
+	}
+	.navigation li {
+		display: block;
+		flex: 1 1 100%;
+	}
+	.navigation a {
+		text-align: center;
+	}
+	#menu {
+		display: none;
+	}
 }
 
 /* Body styles */
@@ -59,6 +133,39 @@ body {
     margin: 0;
     padding: 0;
 }
+
+.destinations-popular {
+    display: grid;
+    grid-template-columns: 300px 300px 300px 300px;
+	  gap: 2rem;
+	  justify-content: center;
+    margin: 1rem;
+}
+
+.destinations-popular img {
+    width: 300px;
+    border-radius: 8px;
+    border: 2px solid #000000;;
+}
+
+main h2, main h3 {
+    text-align: center;
+    margin: 1rem 0;
+}
+
+section {
+  text-align: center;
+  margin: 1rem 0;
+  padding: 1rem;
+}
+
+.testimonial {
+  display: block;
+  text-align: center;
+  margin: 0 auto;
+  width: 100%;
+}
+
 
 /* Footer styles */
 
@@ -173,3 +280,74 @@ footer {
   }
   
 }
+
+a:hover {
+	text-decoration: underline double;
+	background-color: #eee;
+	color: #000;
+}
+
+/*Contact Page*/
+
+.contact p{
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 1rem;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.form {
+  font-family: Arial, sans-serif;
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 1rem;
+  box-sizing: border-box;
+}
+
+.form fieldset{
+  margin: 2rem 0;
+  border: 1px solid #000;
+  border-radius: 6px;
+  padding: .5rem 2%;
+}
+
+.form label{
+  display: block;
+  margin: .5rem 0;
+  padding-top: 1rem;
+}
+
+.form div {
+    padding-top: 1rem;
+    font-size: 0.9rem;
+}
+
+.form input[type="text"], 
+.form input[type="date"]
+{
+  display: block;
+  padding: .75rem;
+  font-size: 1rem;
+  border: 1px solid #000;
+  border-radius: 4px;
+  box-sizing: border-box;;
+}
+
+.form input[type="radio"],
+.form input[type="checkbox"] 
+{
+  margin-right: .5rem;
+}
+
+.form input:required {
+  border: 2px solid #f751a4;
+}
+
+@media screen and (max-width: 600px) {
+  .form {
+    padding: 1rem 1rem;
+  }
+  
+}
+
